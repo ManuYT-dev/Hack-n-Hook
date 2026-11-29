@@ -29,9 +29,15 @@ The game supports both traditional PC controls and a custom hardware fishing con
 
 ### Mouse & Keyboard
 
-| Action | Input |
-|--------|-------|
-| TODO   | TODO  |
+| Action       | Input            |
+|--------------|------------------|
+| Drive Left   | A                |
+| Drive Right  | D                |
+| Fishing-Mode | F                |
+| Prepare Hook | X                |
+| Throw Hook   | Swing with Mouse |
+| Pause        | ESC              |
+
 
 ### Custom Controller
 
