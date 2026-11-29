@@ -49,7 +49,11 @@ The game supports both traditional PC controls and a custom hardware fishing con
 
 # Screenshots
 
-*TODO*
+<img width="2559" height="1354" alt="image" src="https://github.com/user-attachments/assets/99bad894-1a7f-4c06-8e3c-8743a5e86fa4" />
+<img width="2558" height="1320" alt="image" src="https://github.com/user-attachments/assets/005877e2-c302-4c1d-9e0f-a3a9db4c2358" />
+<img width="2557" height="1344" alt="image" src="https://github.com/user-attachments/assets/40a5b684-b62c-485d-bfcb-19c72e4122ee" />
+<img width="1536" height="2048" alt="WhatsApp Image 2026-11-28 at 13 43 24" src="https://github.com/user-attachments/assets/5e823431-24c1-4720-8201-07fc7cfcbd89" />
+
 
 ---
 
