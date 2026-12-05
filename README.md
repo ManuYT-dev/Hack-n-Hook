@@ -29,37 +29,42 @@ The game supports both traditional PC controls and a custom hardware fishing con
 
 ### Mouse & Keyboard
 
-| Action       | Input            |
-|--------------|------------------|
-| Drive Left   | A                |
-| Drive Right  | D                |
-| Fishing-Mode | F                |
-| Prepare Hook | X                |
-| Throw Hook   | Swing with Mouse |
-| Pause        | ESC              |
+| Action          | Input            |
+|-----------------|------------------|
+| Drive Left      | A                |
+| Drive Right     | D                |
+| Fishing-Mode    | F                |
+| Prepare Hook    | X                |
+| Throw Hook      | Swing with Mouse |
+| Reel in         | Hold LMB         |
+| Pause           | ESC              |
 
 
 ### Custom Controller
 
-| Action | Input |
-|--------|-------|
-| TODO   | TODO  |
+You still need a KBM for driving, enabling Fishing-Mode & pausing.
 
+| Action       | Input                         |
+|--------------|-------------------------------|
+| Prepare Hook | Swing the controller backward |
+| Throw Hook   | Swing the controller forward  |
+| Reel in      | Rotate the crank              |
 ---
 
 # Screenshots
 
+## Game
 <img width="2559" height="1354" alt="image" src="https://github.com/user-attachments/assets/99bad894-1a7f-4c06-8e3c-8743a5e86fa4" />
 <img width="2558" height="1320" alt="image" src="https://github.com/user-attachments/assets/005877e2-c302-4c1d-9e0f-a3a9db4c2358" />
 <img width="2557" height="1344" alt="image" src="https://github.com/user-attachments/assets/40a5b684-b62c-485d-bfcb-19c72e4122ee" />
-<img width="1536" height="2048" alt="WhatsApp Image 2026-11-28 at 13 43 24" src="https://github.com/user-attachments/assets/5e823431-24c1-4720-8201-07fc7cfcbd89" />
-
 
 ---
 
 ## Custom Controller
 
-*TODO*
+<img width="3072" height="4096" alt="IMG-20261128-WA0054" src="https://github.com/user-attachments/assets/a5de2b84-82eb-4434-9370-bfb5f3220bea" />
+<img width="3072" height="4096" alt="IMG-20261128-WA0066" src="https://github.com/user-attachments/assets/20cf3033-631c-4a5c-9bde-e99b512a8476" />
+<img width="3072" height="4096" alt="IMG-20261128-WA0064" src="https://github.com/user-attachments/assets/7a8c7bd5-cefb-4cd8-be0f-5324feb96d47" />
 
 ---
 
@@ -67,7 +72,6 @@ The game supports both traditional PC controls and a custom hardware fishing con
 
 - Unity
 - C#
-- Custom Controller Hardware
 
 ---
 
@@ -76,7 +80,10 @@ The game supports both traditional PC controls and a custom hardware fishing con
 ### Requirements
 
 - Windows 10/11
-- Mouse & Keyboard or Custom Controller
+- Mouse & Keyboard
+
+### Cool Peripheral
+- Custom Controller
 
 ### Run the Game
 
@@ -89,7 +96,7 @@ The game supports both traditional PC controls and a custom hardware fishing con
 
 # Development
 
-This game was created during a hackathon within a limited timeframe. The goal was to create a fishing experience while integrating custom hardware into the gameplay.
+This game was created during a hackathon within a limited timeframe of 26h. The goal was to create a fishing experience while integrating custom hardware into the gameplay.
 
 ---
 
